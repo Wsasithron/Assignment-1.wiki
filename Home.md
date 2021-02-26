@@ -37,6 +37,13 @@ https://jenkins.io/download/
 
  * เนื่องจากเราอยากให้ jenkins project ของเราทำงานเป็นแบบ automatic ทุกครั้งที่ source code ใน git มีการถูก commit โดยเราจะเซตเวลาให้ jenkins ตรวจสอบทุกๆนาที่
 ![](https://github.com/Wsasithron/Assignment-1/blob/master/image_jenkins/9.PNG)
+ * **หมายเหตุ เพื่อทำให้ jenkins สามารถ Compile code ที่เขียนไว้และถูกเก็บไว้ในโฟลเดอร์(robotframework)ได้ ต้องทำการเพิ่มคำสั่งเรียกไฟล์มารันเหมือนที่ทำผ่าน command prompt ใน Build โดยในตัวอย่างนี้เลือกใช้ Execute Windows batch command โดยใส่คำสั่ง 
+      * cd C:\Users\Admin\Desktop\Assignment-1\robotframework
+      * robot test.robot
+เป็นการเปลี่ยน path ไปยังที่อยู่ของไฟล์และทำการเรียกใช้ไฟล์
+![](https://github.com/Wsasithron/Assignment-1/blob/master/image_jenkins/16.PNG)
+
+ * เมื่อ config เสร็จก็จะมาถึงหน้าหลักของ jenkins
 ![](https://github.com/Wsasithron/Assignment-1/blob/master/image_jenkins/10.PNG)
 
  * ต่อมาเรามาตรวจสอบกันว่า Job นี้ทำการ Pull Code ของเราลงมาแล้วจริง ๆ(หลังจากได้commit และ push codeขึ้นไปแล้ว)
